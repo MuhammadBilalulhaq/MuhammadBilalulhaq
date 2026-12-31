@@ -165,41 +165,6 @@ fun_fact: "I learn best by building, breaking, and rebuilding things 🔧"
 
 ---
 
----
-
-\<!-- ─────────── PaaniPulse ─────────── -->
-
-\<div align="center">   \<a href="[https://paani-pulse-kohl.vercel.app/](https://paani-pulse-kohl.vercel.app/)">     \<img src="[https://img.shields.io/badge/💧\_PaaniPulse\_—\_Karachi_Water_Crisis_Monitoring-0D1117?style=for-the-badge&logoColor=white](https://img.shields.io/badge/💧_PaaniPulse_—_Karachi_Water_Crisis_Monitoring-0D1117?style=for-the-badge\&logoColor=white)" alt="PaaniPulse" />   \</a> \</div>
-
-\<br/>
-
-> **An AI-powered civic-tech platform** designed to help Karachi residents report water-related problems, track complaints, and monitor emerging water crises through interactive maps and real-time analytics.
->
-> Residents can submit reports with photos and locations, while Google Gemini assists with issue classification, severity assessment, image analysis, and bilingual complaint drafting.
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React_19-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express-000000?style=for-the-badge\&logo=express\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge\&logo=leaflet\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</p>
-
-**Key Features:**
-
-- AI-powered water issue classification and severity assessment.
-- Bilingual reporting and AI assistant (English & Urdu).
-- Interactive Karachi map with live incident markers and crisis heatmaps.
-- Private complaint tracking with a five-stage resolution timeline.
-- Real-time analytics and affected-area insights.
-- Admin dashboard for complaint management and resolution tracking.
-- AI-assisted image analysis and formal KWSC complaint drafting.
-
-\<div align="center">
-
-&#x20; \<a href="[https://paani-pulse-kohl.vercel.app/](https://paani-pulse-kohl.vercel.app/)">     \<img src="[https://img.shields.io/badge/🚀\_Live_Demo-2E9EF7?style=for-the-badge](https://img.shields.io/badge/🚀_Live_Demo-2E9EF7?style=for-the-badge)" />   \</a>   \&nbsp;   \<a href="[https://github.com/MuhammadBilalulhaq/PaaniPulse](https://github.com/MuhammadBilalulhaq/PaaniPulse)">     \<img src="[https://img.shields.io/badge/💻\_Source_Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/💻_Source_Code-181717?style=for-the-badge\&logo=github)" />   \</a>
-
-\</div>
-
-\<br/>
-
----
-
-
 
 <!-- ─────────── Other Projects ─────────── -->
 
